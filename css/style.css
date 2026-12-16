@@ -38,59 +38,69 @@ li{margin:0 0 8px}
 @media (max-width:760px){.intro{grid-template-columns:1fr}.intro .photo{max-width:300px;order:-1}.cv-row{grid-template-columns:1fr;gap:4px}h1{font-size:29px}}
 @media print{nav,.site-footer{display:none}}
 
-/* ===== Space preview, variant B: light theme with nebula banner ===== */
-:root{--ink:#1d2330;--muted:#56606f;--line:#dfe3ea;--accent:#1f3a68;--bg:#f7f8fb}
-html{background:#f7f8fb}
-body{background:var(--bg)}
-.site-header{
-  position:relative;
-  border-bottom:0;
-  background-color:#070a1c;
-  background-image:linear-gradient(180deg,rgba(6,8,20,.50),rgba(6,8,20,.56)),url("../assets/nebula_strip.jpg");
-  background-size:cover,cover;
-  background-position:center 30%,center 62%;
+/* ===== Space preview, variant A: dark nebula ===== */
+:root{--ink:#e4e9f3;--muted:#a9b4c8;--line:rgba(170,190,230,.20);--accent:#9cc4ff;--bg:#060814}
+html{background:#060814}
+body{
+  color:var(--ink);
+  background-color:#060814;
+  background-image:url("../assets/nebula.jpg");
+  background-size:cover;
+  background-position:center top;
   background-repeat:no-repeat;
-  box-shadow:0 2px 14px rgba(8,12,30,.25);
+  background-attachment:fixed;
 }
-.site-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,rgba(120,100,220,0),rgba(140,160,255,.85) 30%,rgba(90,200,205,.8) 70%,rgba(120,100,220,0))}
-.site-header .wrap{align-items:center;padding-top:30px;padding-bottom:28px}
-.site-title{color:#f3f5fb;display:inline-flex;align-items:center;gap:12px}
-.site-title::before{content:"";width:42px;height:42px;flex:none;background:url("../assets/spiral.svg") center/contain no-repeat}
-nav a{color:#dde3ef}
+a{color:var(--accent)}
+a:hover{color:#c9ddff}
+.site-header{border-bottom:1px solid var(--line);background:rgba(6,8,20,.90);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.site-title{color:#f1f4fb;display:inline-flex;align-items:center;gap:12px}
+.site-title::before{content:"";width:40px;height:40px;flex:none;background:url("../assets/spiral.svg") center/contain no-repeat}
+.site-header .wrap{align-items:center}
+nav a{color:#d5dcea}
 nav a:hover{color:#fff}
-nav a[aria-current="page"]{color:#fff;border-bottom-color:#a9c8ff}
-main>.wrap{
-  background:#fff;
-  border:1px solid #e6e9ef;
-  border-radius:12px;
-  padding:38px 46px 46px;
-  box-shadow:0 6px 24px rgba(20,30,60,.06);
-}
+nav a[aria-current="page"]{color:#fff;border-bottom-color:#9cc4ff}
 main{padding:32px 0 44px}
-h2{border-bottom:0;padding-bottom:0}
+main>.wrap{
+  background:rgba(8,11,26,.92);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border:1px solid rgba(170,190,230,.16);
+  border-radius:14px;
+  padding:38px 46px 46px;
+  box-shadow:0 18px 50px rgba(0,0,0,.45);
+}
+h1{color:#f4f6fb}
+h2{color:#f1f4fb;border-bottom:0;padding-bottom:0;position:relative}
 h2::after{
   content:"";display:block;height:22px;margin-top:8px;
   background:
-    linear-gradient(90deg,rgba(31,58,104,.35),rgba(31,58,104,0)) left center/calc(50% - 24px) 1px no-repeat,
-    url("../assets/spiral-light.svg") center/26px 26px no-repeat,
-    linear-gradient(270deg,rgba(31,58,104,.35),rgba(31,58,104,0)) right center/calc(50% - 24px) 1px no-repeat;
+    linear-gradient(90deg,rgba(156,196,255,.45),rgba(156,196,255,0)) left center/calc(50% - 22px) 1px no-repeat,
+    url("../assets/spiral.svg") center/22px 22px no-repeat,
+    linear-gradient(270deg,rgba(156,196,255,.45),rgba(156,196,255,0)) right center/calc(50% - 22px) 1px no-repeat;
 }
-.intro img{border-radius:8px;box-shadow:0 0 0 1px #dde2ea,0 10px 26px rgba(20,30,60,.12)}
-.site-footer{border-top:1px solid var(--line);background:#f1f3f8}
+h3{color:#eef1f8}
+.intro img{border-radius:8px;box-shadow:0 0 0 1px rgba(180,200,240,.28),0 12px 30px rgba(0,0,0,.5)}
+.site-footer{border-top:1px solid var(--line);color:var(--muted);background:rgba(6,8,20,.90)}
 .site-footer .wrap{align-items:center}
 .site-footer .wrap>span:first-child{display:inline-flex;align-items:center;gap:10px}
-.site-footer .wrap>span:first-child::before{content:"";width:24px;height:24px;flex:none;background:url("../assets/spiral-light.svg") center/contain no-repeat}
+.site-footer .wrap>span:first-child::before{content:"";width:22px;height:22px;flex:none;background:url("../assets/spiral.svg") center/contain no-repeat;opacity:.85}
+.site-footer a{color:#b9d3ff}
 @media (max-width:760px){
-  main>.wrap{padding:26px 20px 32px;margin-left:12px;margin-right:12px}
-  .site-header .wrap{padding-top:22px;padding-bottom:20px}
+  main>.wrap{padding:26px 20px 32px;border-radius:12px}
+  main>.wrap{margin-left:12px;margin-right:12px}
   .site-title::before{width:34px;height:34px}
+  body{background-attachment:scroll;background-size:auto 100%}
 }
 @media print{
-  html,body{background:#fff !important}
-  .site-header{background:#fff !important;box-shadow:none;border-bottom:1px solid #ccc}
-  .site-header::after{display:none}
-  .site-title{color:#000 !important}
+  html,body{background:#fff !important;color:#000 !important}
+  body{background-image:none !important}
+  main>.wrap{background:#fff !important;border:0;box-shadow:none;padding:0;backdrop-filter:none}
+  .site-header{background:#fff !important;border-bottom:1px solid #ccc}
   .site-title::before,h2::after,.site-footer .wrap>span:first-child::before{display:none}
-  main>.wrap{background:#fff !important;border:0;box-shadow:none;padding:0}
+  h1,h2,h3,.site-title,nav a{color:#000 !important}
+  a{color:#000 !important}
+  .meta,.cv-row .when{color:#333 !important}
   h2{border-bottom:1px solid #ccc;padding-bottom:6px}
 }
+
+/* Accessibility: visible keyboard focus */
+a:focus-visible{outline:3px solid #ffd27a;outline-offset:3px;border-radius:2px}
