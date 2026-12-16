@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Cody Huls</title>
+<meta name="description" content="Cody Huls: astronomy research at Lowell Observatory, software test automation, and an interest in astronomical instrumentation.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="site-title" href="../">Cody Huls</a>
+  <nav aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../research/" aria-current="page">Research</a></li><li><a href="../cv/">Curriculum Vitae</a></li><li><a href="https://github.com/chuls5">GitHub</a></li><li><a href="https://www.linkedin.com/in/cody-huls/">LinkedIn</a></li></ul></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Research</h1>
+
+<h2>Young binary stars, Lowell Observatory (2019 to 2022)</h2>
+<p>From 2019 to 2022 I worked on the Young Binary Stars project at Lowell Observatory with Dr. Lisa Prato. I joined as a Summer 2019 NAU Astronomy REU intern and was then hired as a research assistant.</p>
+<ul>
+  <li>Measured dynamical mass ratios and fit orbits for young spectroscopic binaries in IDL and Python, using Markov chain Monte Carlo methods and Levenberg-Marquardt least-squares fitting.</li>
+  <li>Used two-dimensional cross-correlation against stellar templates to extract spectral types, radial velocities and v sin i from high-resolution H-band IGRINS spectra of V562 Ori, taken at the Lowell Discovery Telescope.</li>
+  <li>Built a grid of synthetic stellar spectra to use alongside observed templates, so we could cross-correlate our spectra and pull out the radial velocity, spectral type and v sin i of each star in a pair. This is the work I am proudest of from my time at Lowell. The grid gave radial velocities with lower uncertainty than observed templates.</li>
+</ul>
+
+<h3>Observing at McDonald Observatory</h3>
+<p>2.7 m Harlan J. Smith Telescope, Tull Coude Spectrograph. December 2019 to December 2021.</p>
+<ul>
+  <li>Observed for 26 nights of high-resolution optical spectroscopy to measure radial velocities of young stars: 11 nights on site in December 2019, 7 remote in June 2021 and 8 on site in December 2021.</li>
+  <li>Set up and shut down the spectrograph room on each of the 19 on-site nights.</li>
+</ul>
+<p>Opening the dome, calibrating the telescope and staying up all night taking spectra is still my favorite work I have ever done.</p>
+
+<h2>Presentations and posters</h2>
+<div class="pub">
+  <p class="title">Orbital and Circumstellar Properties of the Pre-Main Sequence Double-Lined Spectroscopic Binary System V562 Ori</p>
+  <p class="meta">Abstract (406.15), 240th Meeting of the American Astronomical Society, Pasadena, CA, June 2022</p>
+  <p>C. Huls, L. Prato, S.-Y. Tang, K. Sullivan, C. Johns-Krull and L. Wasserman. <a href="https://ui.adsabs.harvard.edu/abs/2022AAS...24040615H">ADS record</a></p>
+</div>
+<div class="pub">
+  <p class="title">Orbital Parameters for a Young, Low Mass, Spectroscopic Binary Star in Orion</p>
+  <p class="meta">Poster (abstract 272.05), 235th Meeting of the American Astronomical Society, Honolulu, HI, January 2020</p>
+  <p>C. Huls, L. Prato, L. Wasserman, K. Sullivan and L. Nofi. <a href="https://ui.adsabs.harvard.edu/abs/2020AAS...23527205H">ADS record</a></p>
+</div>
+<div class="pub">
+  <p class="title">Orbital Parameters for a Young, Low Mass, Spectroscopic Binary in Orion</p>
+  <p class="meta">Poster, Northern Arizona Planetary Science Alliance Symposium, Flagstaff, AZ, September 2019</p>
+</div>
+<!-- Poster images: if Cody has the poster files, add them here as <img src="../assets/aas235_poster.png" alt="AAS 235 poster"> above each entry. -->
+
+<h2>Earlier research: near-Earth asteroids, Northern Arizona University (Dec 2018 to May 2019)</h2>
+<p>Undergraduate research assistant on near-Earth asteroid research with Dr. Cristina Thomas.</p>
+<ul>
+  <li>Wrote a Python implementation of the Near-Earth Asteroid Thermal Model (NEATM) to predict thermal emission from near-Earth asteroids.</li>
+  <li>Separated reflected sunlight from thermal emission in near-infrared spectra to constrain asteroid albedos.</li>
+</ul>
+
+<h2>Interests</h2>
+<p>Long term, I want to work on astronomical instrumentation and young stars, especially the data pipelines that turn raw frames into science.</p>
+
+<h2>Software engineering and test automation</h2>
+
+<div class="entry">
+  <div class="entry-head"><h3>Engineer II, American Express</h3><span class="meta">Oct 2026 to present</span></div>
+  <p class="org">Digital Banking, money movement products, Phoenix, AZ</p>
+  <ul>
+    <li>Test microservice APIs and grow automation coverage as new features ship.</li>
+    <li>Build AI-assisted testing tools for the team.</li>
+    <li>Stack: Java, TypeScript, Playwright.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><h3>Software Quality Engineer, RTA (Ron Turley Associates)</h3><span class="meta">Mar 2026 to Oct 2026</span></div>
+  <p class="org">Test automation for the Fleet 360 product, working across the QA and Innovation teams, Glendale, AZ</p>
+  <ul>
+    <li>Replaced a $50K/year licensed automation platform that had produced 50 tests in a year with an in-house Playwright and TypeScript suite of 1,200+ tests, built in five months. The suite covered the team&rsquo;s 800-case manual regression plan and extended past it.</li>
+    <li>Cut full regression from about a week of work across five QA engineers to a three-hour parallel run, removing 100+ hours of manual execution per release.</li>
+    <li>Designed the suite for safe parallel execution by partitioning tests by data dependency across five workers with isolated user sessions. Traced chronic flaky tests to environment contamination and pushed for a dedicated automation tenant.</li>
+    <li>Introduced requirement-to-test-to-defect traceability and permission and role coverage matrices, and wrote the team&rsquo;s QA handbook on requirements-based testing, BDD/Gherkin and requirement locking.</li>
+    <li>Built 25+ AI agent tools for requirement extraction, Gherkin authoring, test case generation, Playwright spec authoring and code review. Two QA analysts and two engineers used them daily.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-head"><h3>Software Quality Assurance Tester, GlobalMed</h3><span class="meta">Feb 2025 to Mar 2026</span></div>
+  <p class="org">Test automation for eNow2, GlobalMed&rsquo;s telemedicine platform for secure video visits and clinical workflows, Scottsdale, AZ</p>
+  <ul>
+    <li>Built a production Playwright framework from scratch: 40 spec files in a four-phase pipeline on a staggered overnight schedule, so results were ready before each workday.</li>
+    <li>Set up authentication for 15 user roles with session isolation and parallel execution, so roles could not interfere with each other.</li>
+    <li>Tested patient payment flows end to end, including insurance copay calculation, pre-appointment payment gates and card decline and failure paths, first manually and then as automated regression.</li>
+    <li>Integrated the suite into Azure Pipelines with five GitHub Actions workflows and Allure reports on GitHub Pages.</li>
+    <li>Separated destructive and live multi-user video-call tests into their own phases so they could not corrupt parallel runs.</li>
+    <li>Mentored two CREST high school interns in manual test execution and defect reporting.</li>
+  </ul>
+</div>
+
+<h3>Open source</h3>
+<ul>
+  <li><a href="https://github.com/chuls5/playwright-api-template">playwright-api-template</a>: a Playwright TypeScript API testing template with fixtures, auth strategies, Allure, agents, skills and workflows.</li>
+  <li><a href="https://github.com/chuls5">GitHub profile</a></li>
+</ul>
+</div></main>
+<footer class="site-footer"><div class="wrap"><span>&copy; 2026 Cody Huls</span><span class="links"><a href="https://github.com/chuls5">GitHub</a> &middot; <a href="https://www.linkedin.com/in/cody-huls/">LinkedIn</a></span></div></footer>
+</body>
+</html>
